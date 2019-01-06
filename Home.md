@@ -19,3 +19,14 @@ Implementacija filtera i doterivanje izgleda GUI-ja.
 __________________________________________________________________________
 
 ![GUI screenshot 1](https://i.imgur.com/jyd7VQK.png)
+
+__________________________________________________________________________
+
+Slika na ulazu:
+![Ulaz](https://i.imgur.com/NvRl7k9.jpg)
+
+Slika na izlazu:
+![Izlaz](https://i.imgur.com/36IHHIw.png)
+
+Zakljucak: Ni jedna od isprobanih fukcija gubitka nije u stanju da opise slicnost izmedju dve slike.
+     
