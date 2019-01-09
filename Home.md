@@ -22,13 +22,3 @@ __________________________________________________________________________
 
 __________________________________________________________________________
 
-Slika na ulazu:
-
-![Ulaz](https://i.imgur.com/NvRl7k9.jpg)
-
-Slika na izlazu:
-
-![Izlaz](https://i.imgur.com/36IHHIw.png)
-
-Zakljucak: Ni jedna od isprobanih fukcija gubitka nije u stanju da opise slicnost izmedju dve slike.
-Ideja: Odkompresovanu sliku i orginalnu sliku porediti u Siamese mrezi i njihovu razlicitost posmatrati kao gresku.
