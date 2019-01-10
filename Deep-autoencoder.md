@@ -4,8 +4,8 @@
 
 ## Ulazi
 
-![Inputs](https://imgur.com/xbKSqSO)
+![Inputs](https://i.imgur.com/xbKSqSO.jpg)
 
 ## Uzlazi
 
-![Outputs](https://imgur.com/ipyjtWA)
+![Outputs](https://i.imgur.com/ipyjtWA.jpg)
