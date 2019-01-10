@@ -6,6 +6,6 @@
 
 ![Inputs](https://i.imgur.com/xbKSqSO.jpg)
 
-## Uzlazi
+## Izlazi
 
 ![Outputs](https://i.imgur.com/ipyjtWA.jpg)
